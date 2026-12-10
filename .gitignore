@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+# Runtime state and credentials must never be committed
+data/
+state/
+backups/
+config/
+*.token
+token
+url
+ntfy.json
+.env
+*.env
+!examples/config.example.env
+*.log
+.DS_Store

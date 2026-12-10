@@ -1,0 +1,5 @@
+name: "fleet_workspace"
+title: "Fleet Shared Workspace"
+description: "Dispatch tasks and exchange files between agent seats through a private-network shared workspace service: per-seat bearer tokens with directory scopes, a file-based task state machine with auto-ack and receipts, a task board, and a Mac desktop workbench sync. No command execution."
+category: "Work and knowledge"
+include_in_prompt: true
