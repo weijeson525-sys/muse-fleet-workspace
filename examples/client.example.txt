@@ -1,0 +1,11 @@
+Mac / client credential layout (create locally, never commit):
+
+  ~/.fleet-workspace/url    one line, e.g. http://<TAILNET_IP>:18791
+  ~/.fleet-workspace/token  one line, the seat token issued by admin.py
+                            (chmod 600; shown only once at issue time)
+
+Issue / revoke / list seat tokens on the server:
+
+  python3 app/admin.py issue agent-a
+  python3 app/admin.py revoke agent-a
+  python3 app/admin.py list

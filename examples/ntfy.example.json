@@ -1,0 +1,1 @@
+{"_comment":"Optional push notifications. Place the real file at $FWS_ROOT/state/ntfy.json (mode 600, outside the workspace data tree). Topics are <topic_prefix><seat>.","from":"coordinator","token":"<NTFY_TOKEN>","topic_prefix":"fws-","url":"https://ntfy.example.com"}
